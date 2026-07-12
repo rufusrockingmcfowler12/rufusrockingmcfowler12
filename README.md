@@ -1,16 +1,17 @@
-## Hi there 👋
+# Rufus McFowler
 
-<!--
-**rufusrockingmcfowler12/rufusrockingmcfowler12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance bass player, session musician, and audio engineer. Certified cat lover.
 
-Here are some ideas to get you started:
+I currently work at **Sonic Groove Studios**, where I help with tracking sessions,
+scratch bass parts, live room setup, and the occasional last-minute fill-in gig.
+Outside the studio, I keep a few small tools here for audio cleanup, batch file
+conversion, and organizing charts before rehearsals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+- `bass-tab-archive`: notes, charts, and practice references for bass sessions
+- `rufusmcfowler.github.io`: a simple personal site with contact info
+
+## Contact
+
+- Email: rufusrockingmcfowler12@gmail.com
